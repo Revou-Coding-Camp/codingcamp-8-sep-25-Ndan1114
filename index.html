@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Project</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Todo List</h1>
+        </header>
+
+        <div class="input-section">
+            <form id="todo-form">
+                <div class="form-group">
+                    <label for="todo-input">Tugas Baru</label>
+                    <input type="text" id="todo-input" placeholder="Masukkan tugas Anda..." required>
+                </div>
+                <div class="form-group">
+                    <label for="date-input">Tanggal</label>
+                    <input type="date" id="date-input" required>
+                </div>
+                <button type="submit">Tambah Tugas</button>
+            </form>
+        </div>
+
+        <div class="controls-section">
+            <div class="search-filter">
+                <div class="form-group">
+                    <label for="search-input">Cari Tugas</label>
+                    <input type="text" id="search-input" placeholder="Cari berdasarkan nama tugas...">
+                </div>
+            </div>
+            
+            <div class="actions">
+                <button id="delete-all-btn" class="delete-all-btn">Hapus Semua</button>
+            </div>
+        </div>
+
+        <div class="filter-section">
+            <button class="filter-btn active" data-filter="all">Semua</button>
+            <button class="filter-btn" data-filter="pending">Belum Selesai</button>
+            <button class="filter-btn" data-filter="completed">Selesai</button>
+        </div>
+
+        <div class="todo-list">
+            <ul id="todo-items">
+                <!-- tugas diambil dari fungsi js -->
+            </ul>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
